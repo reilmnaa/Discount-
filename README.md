@@ -1,0 +1,2 @@
+# Discount-
+Informatics homework 
